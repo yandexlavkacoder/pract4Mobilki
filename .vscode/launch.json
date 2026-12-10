@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Атлас стран (Chrome)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "flutterMode": "release",
+      "toolArgs": [
+        "--web-hostname=127.0.0.1",
+        "--dart-define-from-file=api_keys.local.json"
+      ]
+    }
+  ]
+}
